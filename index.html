@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA: Medo ou Maravilha?</title>
+</head>
+<body style="background:#0f172a;color:#fff;font-family:sans-serif;padding:20px;">
+<div style="background:#1e293b;padding:20px;border-radius:12px;max-width:600px;margin:auto;">
+<h1 style="color:#38bdf8;">IA: Medo ou Maravilha?</h1>
+<div id="app">Carregando...</div>
+</div>
+<script>
+var e=0,f=[],c=[{t:"Assim que saiu da escola você se depara com um totem na praça. A tela acende: 'Olá, sou uma IA. Quer testar como posso te ajudar com a lição de casa?'",o:[{b:"Isso é assustador!",x:"No início ficou com medo do que essa tecnologia pode fazer.",n:1},{b:"Isso é maravilhoso!",x:"Quis saber como usar IA no seu dia a dia.",n:2}]},{t:"Você recua. Já viu filmes de robôs dominando o mundo. O totem diz: 'Calma, só explico frações. Não guardo seus dados. Quer ver meu código?'",o:[{b:"Que código? Como garante minha privacidade?",x:"Percebeu que questionar e entender a tecnologia é importante.",n:3},{b:"Melhor não. Vou pra casa.",x:"Decidiu se afastar sem entender como a IA realmente funciona.",n:4}]},{t:"Você toca na tela. 'Me ajuda com fotossíntese?' Em 1 segundo aparecem esquemas e a IA pergunta: 'Prefere um resumo ou um quiz pra prova de amanhã?'",o:[{b:"Manda o quiz! Isso vai salvar minha nota.",x:"Descobriu que IA pode ser uma tutora pessoal 24h.",n:5},{b:"Espera, usar isso na escola é trapaça?",x:"Começou a refletir sobre ética e uso responsável da IA.",n:3}]},{t:"O totem mostra seu código-fonte e política de dados: 'Não salvo nada, só processo e apago. Igual calculadora'. Você entende que nem toda IA é igual.",o:[{b:"Saquei. Então posso usar como ferramenta, não muleta.",x:"Aprendeu a diferença entre usar IA pra aprender vs pra copiar.",n:5},{b:"Ainda acho arriscado deixar máquina pensar.",x:"Manteve postura crítica sobre dependência tecnológica.",n:4}]},{t:"Você foi pra casa sem testar. Na noite, ficou empacado na tarefa de matemática enquanto seus amigos usaram a IA pra entender a matéria e terminaram rápido.",o:[{b:"Final: Talvez eu devesse ter tentado entender primeiro.",x:"Concluiu que o medo sem informação pode te deixar pra trás.",n:6}]},{t:"Com a ajuda da IA você entendeu fotossíntese e ainda criou um mapa mental. Na prova, tirou 9. Você percebeu que IA não faz por você, te ensina a fazer melhor.",o:[{b:"Final: IA é ferramenta poderosa se eu souber usar.",x:"Virou referência na turma sobre como estudar com tecnologia.",n:6}]},{t:"FIM",o:[]}];function d(){var h='';if(e==6){h+='<p><b>Sua jornada:</b></p><div style="background:#0f172a;padding:15px;border-radius:8px;margin:15px 0;">';for(var i=0;i<f.length;i++){h+='• '+f[i]+'<br><br>';}h+='</div><button onclick="r()" style="background:#38bdf8;color:#0f172a;border:0;padding:12px 20px;border-radius:8px;font-weight:bold;">Jogar Novamente</button>';}else{h+='<p style="margin-bottom:20px;line-height:1.5;">'+c[e].t+'</p>';for(var i=0;i<c[e].o.length;i++){h+='<button onclick="g('+i+')" style="display:block;width:100%;background:#334155;border:2px solid #475569;color:#e2e8f0;padding:14px;margin:8px 0;border-radius:8px;text-align:left;">'+c[e].o[i].b+'</button>';}}document.getElementById('app').innerHTML=h;}function g(i){var o=c[e].o[i];f.push(o.x);e=o.n;d();}function r(){e=0;f=[];d();}d();
+</script>
+</body>
+</html>
